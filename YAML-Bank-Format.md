@@ -6,13 +6,13 @@ The `bankmeta` structure is as follows:
 # The top level field must be present in the main bank's YAML
 bankmeta:
   # The fields below can safely be left out
-  audiobank offset: 0        # default is 0
-  size: 0                    # default is 0
-  storage medium: MEDIUM_RAM # default is 0
-  sequence player: BGM       # default is 2
-  audiotable id: 1           # default is 1
-  soundfont id: DEFAULT      # default is 255
-  NUM_EFFECTS: 0             # default is 0
+  audiobank offset: 0         # default is 0
+  size: 0                     # default is 0
+  storage medium: MEDIUM_CART # default is 2
+  sequence player: BGM        # default is 2
+  audiotable id: 1            # default is 1
+  soundfont id: DEFAULT       # default is 255
+  NUM_EFFECTS: 0              # default is 0
 
   # The fields below must be present
   NUM_INSTRUMENTS: 16
